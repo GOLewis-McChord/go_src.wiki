@@ -4,8 +4,6 @@ The direction.csv file stored in go/data/routes/ identifies names, descriptions,
 
 # Fields
 
-The following are the fields for direction.csv:
-
 ## direction_id (required)
 
 A unique identifier for the direction that is hexadecimal. Failure to utilize a unique identifier will mean that the scripts will only retain the attributes of the last read line.
