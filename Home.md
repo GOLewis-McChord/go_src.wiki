@@ -14,7 +14,7 @@ stop.py
 ## Routes
 [[direction.csv|direction.csv]]
 
-joint.csv
+[[joint.csv|joint.csv]]
 
 service.csv
 
