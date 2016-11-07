@@ -7,9 +7,13 @@ The GO Lewis-McChord software suite takes data from an online database and conve
 
 ### Qualifications
 To complete this project the contractor must have:
+
 (1) Proficiency with building web and/or mobile applications including design/UX, storing/retrieving data, and managing files on a server
+
 (2) Experience deploying applications which includes building a test suite, a devops pipeline (Vagrant, Docker, Git/GitHub, CircleCI, etc.), testing, and management of applications in production
+
 (3) Familiarity with python and knowledge about how to run scripts and return files in the cloud
+
 (4) Knowledge about transit planning (GTFS, route planning, ridership tracking) is highly preferred
 
 ## Base Application
