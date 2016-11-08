@@ -17,7 +17,7 @@ To complete this project the contractor must have:
 (4) Knowledge about transit planning (GTFS, route planning, ridership tracking) is highly preferred
 
 ## Base Application
-**Time: 80 hours**
+**Time: 100 hours**
 
 The current base application is a django based framework with RESTful API (JSON formatted data). It is hosted on heroku. A determination must be made about whether to continue using the existing base application for data management or to switch this back-end to something else. Note that most scripts utilized in the GO Lewis-McChord project are written in python and must be called to be able to generate queries used for the driver entry and report running portals. The django application would need modification for CORS if the front-end comes from a different application.
 
