@@ -8,6 +8,9 @@
 While this will take non-trivial time and some back-and-forth, it should not take more than a week once we start on the project. It will mostly depend on how quickly we can have dialogue about the GIS files.
 
 ## The Works - Documentation, Video, and Presentation: add $1000
+
+I will first provide you with the wiki updates and the videos. Then we will schedule a Q&A session for review where feedback can be provided and we can walk through the process. Feedback from that will be used to update the videos and wikis for a final review and approval.
+
 * Update the go_src wiki and master.py to present a clear step-by-step pipeline of what happens at each step; required inputs and software, what work needs to be done in what order, what the expected outputs are, which role should be responsible for this work, and where it fits into the general pipeline. The wiki will serve as the main deliverable although for legacy a word document may be created by copying the contents of the wiki.
 * Video presentation(s) on how to plan using the Django golewismcchord framework. The videos will cover: (1) Geography and Stops, (2) Services & Holidays, (3) Joint, (3) Routes & Segments, and (4) Scripting. There will be 4 videos unless (4) scripting is broken into smaller segments to improve communication.
 * 1 hour Question and Answer session with the team to determine if the documentation is sufficient. This will be followed up with changes to the wiki and videos.
