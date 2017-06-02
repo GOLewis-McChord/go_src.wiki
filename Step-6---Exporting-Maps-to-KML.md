@@ -9,3 +9,6 @@ For display on the webpages, each route needs to be exported individually. To do
 
 ## Note on Stops
 Do not export any stop maps that have been created. In /src/static/kml/ there is a `stops.kml` file but it is generated from the information in Django and will much more accurately reflect the system. Feel free to maintain and keep a map of stops for internal purposes but do not replace the `stops.kml` file.
+
+## Next Step
+[[Step 7 Process and Validate | Step 7 - Process and Validate]]
