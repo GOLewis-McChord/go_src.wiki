@@ -21,4 +21,5 @@ For a step-by-step guide to planning routes and stops for GO Transit please see 
 [[Step 7 Process and Validate | Step 7 - Process and Validate]]
 
 For a video tutorial please view on YouTube here:
+
 https://www.youtube.com/watch?v=QKdnzcdJQoY&list=PL3n1AW_TBoKvrc-3dxfQi_QAVbgcr8COt&index=1
