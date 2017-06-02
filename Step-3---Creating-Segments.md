@@ -8,6 +8,8 @@ Then select the Route for which the segment belongs. If the route has not yet be
 
 Follow this with the direction which will read to "X" in the application and on the website. The description should then read From "Y" to "X".
 
+Please remember that all measurements here are in **seconds**. For arrival and depart times it is imperative to use seconds.
+
 ## First Stop
 For all stops select the appropriate stop (make sure to get not just the correct location but also point) from the drop down menu. For the first stop set the arrive AND depart to both 0 unless you want the vehicle to stall at the location in which case the depart may be later than arrival. For timed the times are considered exact for the first stop always.
 
