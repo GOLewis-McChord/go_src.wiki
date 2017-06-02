@@ -7,3 +7,6 @@ http://golewismcchord.herokuapp.com/admin/
 For a step-by-step guide to planning routes and stops for GO Transit please set the tutorial below:
 
 [[Step 1 Route KML Shapes | Step 1 - Route KML Shapes]]
+[[Step 1 Route KML Shapes | Step 1 - Route KML Shapes]]
+[[Step 1 Route KML Shapes | Step 1 - Route KML Shapes]]
+[[Step 1 Route KML Shapes | Step 1 - Route KML Shapes]]
