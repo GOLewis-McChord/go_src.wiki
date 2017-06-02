@@ -18,5 +18,5 @@ Provide the first date of operation, the current speed limit in the zone around 
 ## Shelters and Signs
 Follow the prompt to add information about any shelters or signage that is available at the stop.
 
-
-
+## Next Step
+[[Step 3 Creating Segments | Step 3 - Creating Segments]]
