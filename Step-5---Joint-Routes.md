@@ -15,3 +15,6 @@ Provide the schedule with a unique ID, a start time, and an end time. Then you c
 
 ## Segments
 Add segments that fit the schedule in order and reflect that order in the first column starting with 0 and incrementing by 1. Then select the segment in the second column. The third column, `DIR TYPE`, indicates whether the trip is outbound, inbound, or a loop. Select the appropriate option.
+
+## Next Step
+[[Step 6 Exporting Maps to KML | Step 6 - Exporting Maps to KML]]
