@@ -16,3 +16,6 @@ Set an arrival time based on an early estimate of when the vehicle should arrive
 
 ## Final Stop
 Set the expected arrival for the final stop just as you would for intermediate stops. However the departure must exactly equal the headway and the times are always considered approximate no matter what.
+
+## Next Step
+[[Step 4 Services and Holidays | Services and Holidays]]
