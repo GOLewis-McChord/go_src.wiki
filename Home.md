@@ -12,7 +12,7 @@ For a step-by-step guide to planning routes and stops for GO Transit please set 
 
 [[Step 3 Creating Segments | Step 3 - Creating Segments]]
 
-[[Step 4 Services and Holidays | Services and Holidays]]
+[[Step 4 Services and Holidays | Step 4 - Services and Holidays]]
 
 [[Step 5 Joint Routes | Step 5 - Joint Routes]]
 
