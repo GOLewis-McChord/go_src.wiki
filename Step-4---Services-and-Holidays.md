@@ -9,3 +9,6 @@ Let's imagine that we originally planned Routes 1&2 and Routes 3&4 with the same
 
 ## Adding a Holiday
 Simply add a new unique ID and choose the date of the holiday. The scripting handles how the holiday affects which services and routes.
+
+## Next Step
+[[Step 5 Joint Routes | Step 5 - Joint Routes]]
