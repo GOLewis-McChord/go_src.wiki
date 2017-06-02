@@ -19,3 +19,6 @@ Where FID and Shape_ID are set to the shape number which must match its correspo
 
 ## ESRI
 For ESRI it is the same process except the description is inside the database table for the shapefile. But it must be exported to KML and added to Google My Maps in order to be properly processed for the GTFS and website later.
+
+## Next Step
+[[Step 2 Add Stops to Django | Step 2 - Add Stops to Django]]
