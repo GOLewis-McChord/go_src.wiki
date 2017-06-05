@@ -1,5 +1,5 @@
 ## Overview
-The final step is to run the scripting and validate the output shapes, GTFS, and website.
+The final step is to run the scripting from pycharm and validate the output shapes, GTFS, and website.
 
 ## Run Scripting
 In /src/scripts/ there is a file called `master.py`. This file will run the entire process of route planning and outputs GTFS, webpages, and timetables if `ROUTE = True`.
@@ -23,4 +23,4 @@ git commit -m 'ADD A MESSAGE HERE.'
 git push origin master
 ```
 
-Then zip the GTFS files and the web files and email them to the appropriate parties.
+Then zip the GTFS files and the web files. Email the GTFS files to Sound Transit and/or their OneBusAway contractor. The web pages are emailed to MWR. Note that the git push will automatically update the maps but MWR must update the webpages for the schedules.
