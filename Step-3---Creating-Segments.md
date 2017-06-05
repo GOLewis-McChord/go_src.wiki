@@ -11,13 +11,13 @@ Follow this with the direction which will read to "X" in the application and on 
 Please remember that all measurements here are in **seconds**. For arrival and depart times it is imperative to use seconds.
 
 ## First Stop
-For all stops select the appropriate stop (make sure to get not just the correct location but also point) from the drop down menu. For the first stop set the arrive AND depart to both 0 unless you want the vehicle to stall at the location in which case the depart may be later than arrival. For timed the times are considered exact for the first stop always.
+For all stops select the appropriate stop (make sure to get not just the correct location but also point) from the drop down menu. For the first stop set the arrive AND depart to both 0 unless you want the vehicle to wait at the location in which case the depart may be later than arrival. Always select `times are considered exact` for the first stop.
 
 ## Intermediate Stops
-Set an arrival time based on an early estimate of when the vehicle should arrive. Almost always the depart will be the same value. The only exception is if the vehicle is expected to wait at the stop then the depart may be later. If there is an exact depart time mark that the times are considered exact. Otherwise choose times are considered approximate which is the most often value for stops that are not the first stop of the segment.
+Set an arrival time based on an early estimate of when the vehicle should arrive. Almost always the depart will be the same value. The only exception is if the vehicle is expected to wait at the stop then the depart may be later. If there is an exact depart time select `times are considered exact`. Otherwise choose `times are considered approximate` which most often is the value for intermediate stops.
 
 ## Final Stop
-Set the expected arrival for the final stop just as you would for intermediate stops. However the departure must exactly equal the headway and the times are always considered approximate no matter what.
+Set the expected arrival for the final stop just as you would for intermediate stops. However the departure must exactly equal the segment length and you must select `times are considered approximate`.
 
 ## Next Step
 [[Step 4 Services and Holidays | Step 4 - Services and Holidays]]
