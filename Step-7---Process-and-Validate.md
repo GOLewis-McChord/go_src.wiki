@@ -12,6 +12,12 @@ The first step in validation is to review shape orderings in /reports/gtfs/test/
 ## Validate GTFS
 In /reports/gtfs/validate/ there is an executable called `feedvalidator.exe`. On Windows run the file and select the location `../files`. In Linux download and install WINE to run the executable. The executable will produce an HTML file with the errors and warnings it found in validation. All errors must be resolved before submitting the GTFS feed to OneBusAway.
 
+The following lists common errors  and how to solve them:
+* **Stop is not in stops.txt**: In Django check the availability to make sure the stop is currently available
+* **Shape is not in shapes.txt**: Make sure that the latest version of the Google Maps has exported correctly and has been labeled shapes.kml in /data/routes/kml/
+* **Timetravel detected**: Check to make sure the segment has proper arrival and departure times; if a joint is involved check the schedules and offsets
+* **Warning in trip X-X-X-X**: This is safe to ignore but you can check the ID as `joint-schedule-segment-X` where X is the current iteration of generating a trip from the segment
+
 ## Validate Website
 This is a more manual validation. Before pushing all results to the go_reports GitHub open /reports/web/index.html in your browser of choice. Explore the transit pages and confirm that what is displayed is as expected.
 
