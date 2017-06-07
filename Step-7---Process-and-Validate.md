@@ -6,6 +6,8 @@ In /src/scripts/ there is a file called `master.py`. This file will run the enti
 
 Simply open the file in pycharm with an anaconda 3.5 environment then click run (green play arrow) at the top. Any warnings or errors from the scripting will appear in the console at the bottom of the window. When each step is completed it will output a message. Remember that it will download all data from online so the first step may take anywhere from a minute to upwards of 10 minutes. To tell if its working check subdirectories in /data/ and see if their timestamps have been updated.
 
+Note: For running ridership use `rider/ridership.py`. The multithreading package called `multiprocessing` errors when it is called from another script.
+
 ## Validate Shapes
 The first step in validation is to review shape orderings in /reports/gtfs/test/. When Google My Maps exports shapes to KML they are often broken into pieces. However, for the GTFS to work it needs every point in order. The script employs a lot of heavy algorithmic logic to stitch the pieces in order to form a coherent route and then assign incrementing numbers to each point. It also outputs how it orders all of the points as a KML file that you can verify in Google My Maps. These are the files in /reports/gtfs/test/. You do not need to verify them all but test the most complicated routes by loading the KML files into Google My Maps and clicking on points to make sure they are ordered properly.
 
