@@ -17,5 +17,8 @@ Shape_ID is a unique integer for the shape and must match the corresponding segm
 ## ESRI
 For ESRI it is the same process except the description is inside the database table for the shapefile. But it must be exported to KML and added to Google My Maps in order to be properly processed for the GTFS and website later.
 
+## Note on Loops
+Loops require a special piece of extra detail. Google exports looped lines in a way that cannot be algorithmically reassembled in our software. To fix this as to not cause errors with the GTFS we must split up the loop line segment. To do this create a shape that starts at the beginning of the route and contains the entire loop except the last few points (up to you where to split it). Then create another line that finishes the last few points. Give them the same Shape_ID and Route_ID.
+
 ## Next Step
 [[Step 2 Add Stops to Django | Step 2 - Add Stops to Django]]
