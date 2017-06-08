@@ -19,7 +19,7 @@ Provide the first date of operation, the current speed limit in the zone around 
 Follow the prompt to add information about any shelters or signage that is available at the stop.
 
 ## Note of Stop Naming Conventions
-The parameters above require that a location number must be between or equal to the minimum and maximum values for the geography in which it is contained. Selecting the right number is up to the planner. Ideally try to keep stops in some logical ordering. When possible try to predict where stop might be and leave gaps in between the existing stops to account for them. Although this is not necessary.
+The parameters above require that a location number must be between or equal to the minimum and maximum values for the geography in which it is contained. Selecting the right number is up to the planner. Ideally try to keep stops in some logical ordering. When possible try to predict where a stop might be and leave gaps in between the existing stops to account for them. Although this is not necessary.
 
 ## Next Step
 [[Step 3 Creating Segments | Step 3 - Creating Segments]]
